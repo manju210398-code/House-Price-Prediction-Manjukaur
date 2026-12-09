@@ -23,6 +23,7 @@ if not hasattr(location_encoder, "classes_"):
     location_encoder.fit(["Downtown", "Suburban"])
 
 st.title("House Price Prediction")
+st.caption("Developed by Manju")
 x_Condition = st.selectbox(
     "condition",
     ["Excellent", "Good", "Fare", "Poor"]
